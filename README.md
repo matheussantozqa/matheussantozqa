@@ -5,7 +5,7 @@ Florianópolis, Brazil · Open to remote and international roles
 
 QA Automation Engineer with 4+ years of experience in mobile and web test automation. At Petz, I automated 100+ E2E scenarios with Robot Framework, Appium and BrowserStack, helped reduce production defects by 35% and brought AI into the team's QA process.
 
-I build test frameworks in JavaScript/TypeScript and Python, run them on real devices and wire them into CI/CD, pairing UI automation with API testing, SQL data validation and shift-left work on acceptance criteria.
+I build test frameworks in JavaScript/TypeScript and Python, run them on real devices and wire them into CI/CD, pairing UI automation with API testing, SQL data validation and shift-left work on acceptance criteria. I also use AI in day-to-day QA, with Claude Code agents and custom skills for test generation, test ID requests, refactoring and suite maintenance.
 
 ISTQB CTFL certified · Portuguese (native) · English (advanced) · Spanish (intermediate)
 
@@ -29,6 +29,8 @@ ISTQB CTFL certified · Portuguese (native) · English (advanced) · Spanish (in
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF.svg?style=for-the-badge&logo=github-actions&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED.svg?style=for-the-badge&logo=docker&logoColor=white)
 ![Jira](https://img.shields.io/badge/Jira-0052CC.svg?style=for-the-badge&logo=jira&logoColor=white)
+![Claude Code](https://img.shields.io/badge/Claude_Code-D97757.svg?style=for-the-badge&logo=claude&logoColor=white)
+![AI-Assisted Testing](https://img.shields.io/badge/AI--Assisted_Testing-6E40C9.svg?style=for-the-badge)
 
 ---
 
